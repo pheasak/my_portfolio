@@ -9,8 +9,13 @@ module.exports = {
   entry: './src/js/main.js',
   output: {
     path: path.resolve(__dirname, 'dist'),
-    filename: 'bundle.js',
+    filename: '[name].bundle.js',
+    chunkFilename: '[name].[contenthash:8].js',
     clean: true,
+  },
+  performance: {
+    maxEntrypointSize: 300000,
+    maxAssetSize: 650000,
   },
   module: {
     rules: [

@@ -1,10 +1,7 @@
 import '../css/styles.css';
-import { initParticles } from './particles';
 import profileImg from '../assets/profile.jpg';
 
 document.addEventListener('DOMContentLoaded', () => {
-  const particleController = initParticles();
-  initParticleToggle(particleController);
   initProfileImages();
   initFlipCards();
   initNavigation();
@@ -14,6 +11,16 @@ document.addEventListener('DOMContentLoaded', () => {
   initBlogInteractions();
   initContactInteractions();
   initResumeActions();
+
+  // Lazy-load Three.js particle engine so initial page render is non-blocking
+  import(/* webpackChunkName: "three-particles" */ './particles')
+    .then(({ initParticles }) => {
+      const particleController = initParticles();
+      initParticleToggle(particleController);
+    })
+    .catch(() => {
+      // Gracefully ignore if WebGL/chunk fails to load
+    });
 });
 
 function initProfileImages() {
