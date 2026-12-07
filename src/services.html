@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services — Ros Rithsakphea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body data-particle-theme="services">
+  <canvas id="canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/75 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 font-display font-bold text-lg tracking-tight text-white">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]"></span>
+        <span>Ros Rithsakphea</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1.5" aria-label="Primary">
+        <a data-nav-link href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Home</a>
+        <a data-nav-link href="about.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">About</a>
+        <a data-nav-link href="projects.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Projects</a>
+        <a data-nav-link href="services.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Services</a>
+        <a data-nav-link href="blog.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Blog</a>
+        <a data-nav-link href="resume.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Resume</a>
+        <a data-nav-link href="contact.html" class="ml-2 px-4 py-1.5 rounded-lg text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition">Contact</a>
+      </nav>
+      <button id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg border border-white/10 text-slate-300 hover:text-white hover:bg-white/5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-slate-950/95 backdrop-blur-2xl px-5 py-4 space-y-1.5">
+      <a data-nav-link href="index.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Home</a>
+      <a data-nav-link href="about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">About</a>
+      <a data-nav-link href="projects.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Projects</a>
+      <a data-nav-link href="services.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Services</a>
+      <a data-nav-link href="blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Blog</a>
+      <a data-nav-link href="resume.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Resume</a>
+      <a data-nav-link href="contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-sky-400 border border-sky-500/30 bg-sky-500/10">Contact</a>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 py-14 space-y-14">
+    <section class="max-w-3xl">
+      <span class="font-mono text-xs text-cyan-400">ServiceCatalog(platform: "iOS & Android")</span>
+      <h1 class="text-4xl sm:text-5xl font-bold text-white tracking-tight mt-1">Mobile Engineering Services</h1>
+      <p class="text-slate-300 mt-3 text-lg">End-to-end Flutter development from architecture and UI component systems to payment gateways and real-time backends.</p>
+    </section>
+
+    <!-- Service Cards -->
+    <section class="grid sm:grid-cols-2 gap-6" data-reveal>
+      <div class="glass-card p-7">
+        <div class="font-mono text-xs text-sky-400 mb-2">01 / CROSS-PLATFORM</div>
+        <h2 class="text-xl font-bold text-white mb-2">Flutter iOS &amp; Android Apps</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Single-codebase mobile apps with native-grade 60fps animations, MVVM architecture, and GetX reactive state management.</p>
+      </div>
+      <div class="glass-card p-7">
+        <div class="font-mono text-xs text-indigo-400 mb-2">02 / REAL-TIME &amp; AI</div>
+        <h2 class="text-xl font-bold text-white mb-2">WebSockets, Chat &amp; AI Assistants</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Live order tracking, instant messaging, push notifications via Firebase, and conversational AI assistant workflows.</p>
+      </div>
+      <div class="glass-card p-7">
+        <div class="font-mono text-xs text-emerald-400 mb-2">03 / FINTECH &amp; MAPS</div>
+        <h2 class="text-xl font-bold text-white mb-2">Bakong Payments &amp; Location Services</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Secure digital transaction flows with Bakong Payment Gateway and live route/delivery tracking via Google Maps SDK.</p>
+      </div>
+      <div class="glass-card p-7">
+        <div class="font-mono text-xs text-purple-400 mb-2">04 / DESIGN SYSTEMS</div>
+        <h2 class="text-xl font-bold text-white mb-2">Reusable Flutter UI Libraries</h2>
+        <p class="text-sm text-slate-300 leading-relaxed">Modular, theme-driven widget kits that accelerate multi-team feature delivery and guarantee visual consistency.</p>
+      </div>
+    </section>
+
+    <!-- Interactive Scope Estimator -->
+    <section class="glass-card p-7 sm:p-9" data-reveal>
+      <div class="mb-6">
+        <span class="font-mono text-xs text-sky-400">InteractiveCalculator()</span>
+        <h2 class="text-2xl font-bold text-white mt-1">Project Scope &amp; Timeline Estimator</h2>
+        <p class="text-sm text-slate-400 mt-1">Select your app tier and integrations to preview an estimated delivery window and recommended stack.</p>
+      </div>
+
+      <form id="scope-estimator" class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-6">
+          <div>
+            <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">1. Application Tier</div>
+            <div class="grid sm:grid-cols-3 gap-3">
+              <label class="cursor-pointer">
+                <input type="radio" name="appType" value="mvp" class="peer sr-only" checked />
+                <div class="p-4 rounded-xl border border-white/10 bg-slate-950/60 peer-checked:border-sky-400 peer-checked:bg-sky-500/15 transition">
+                  <div class="font-semibold text-white text-sm">Focused MVP</div>
+                  <div class="text-xs text-slate-400 mt-1">Core flows &amp; auth</div>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="appType" value="enterprise" class="peer sr-only" />
+                <div class="p-4 rounded-xl border border-white/10 bg-slate-950/60 peer-checked:border-sky-400 peer-checked:bg-sky-500/15 transition">
+                  <div class="font-semibold text-white text-sm">B2B / Logistics</div>
+                  <div class="text-xs text-slate-400 mt-1">Multi-role workflows</div>
+                </div>
+              </label>
+              <label class="cursor-pointer">
+                <input type="radio" name="appType" value="superapp" class="peer sr-only" />
+                <div class="p-4 rounded-xl border border-white/10 bg-slate-950/60 peer-checked:border-sky-400 peer-checked:bg-sky-500/15 transition">
+                  <div class="font-semibold text-white text-sm">Super App</div>
+                  <div class="text-xs text-slate-400 mt-1">Multi-domain suite</div>
+                </div>
+              </label>
+            </div>
+          </div>
+
+          <div>
+            <div class="text-xs font-mono uppercase tracking-wider text-slate-400 mb-3">2. Integrations</div>
+            <div class="grid sm:grid-cols-2 gap-3">
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-white/10 bg-slate-950/60 cursor-pointer hover:border-white/20">
+                <input type="checkbox" name="features" value="realtime" class="accent-sky-400 w-4 h-4" checked />
+                <span class="text-sm text-slate-200">Real-Time Chat / WebSocket</span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-white/10 bg-slate-950/60 cursor-pointer hover:border-white/20">
+                <input type="checkbox" name="features" value="payments" class="accent-sky-400 w-4 h-4" />
+                <span class="text-sm text-slate-200">Bakong Payment Gateway</span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-white/10 bg-slate-950/60 cursor-pointer hover:border-white/20">
+                <input type="checkbox" name="features" value="maps" class="accent-sky-400 w-4 h-4" />
+                <span class="text-sm text-slate-200">Google Maps &amp; Live Tracking</span>
+              </label>
+              <label class="flex items-center gap-3 p-3.5 rounded-xl border border-white/10 bg-slate-950/60 cursor-pointer hover:border-white/20">
+                <input type="checkbox" name="features" value="ai" class="accent-sky-400 w-4 h-4" />
+                <span class="text-sm text-slate-200">AI Assistant Integration</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 rounded-2xl p-6 bg-slate-950/80 border border-sky-400/25 space-y-4">
+          <div class="font-mono text-xs text-sky-400 uppercase tracking-wider">Estimated Delivery</div>
+          <div id="est-timeline" class="text-3xl font-display font-bold text-white">6 – 8 Weeks</div>
+          <p id="est-summary" class="text-sm text-slate-300"></p>
+          <div class="pt-3 border-t border-white/10">
+            <div class="font-mono text-xs text-slate-400 mb-1.5">Recommended Stack</div>
+            <div id="est-stack" class="font-mono text-xs text-emerald-300 leading-relaxed"></div>
+          </div>
+          <a href="contact.html" class="block text-center w-full py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">
+            Discuss This Scope →
+          </a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/10 mt-16 bg-slate-950/60 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="font-mono">© 2026 Ros Rithsakphea — Phnom Penh, Cambodia</div>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/pheasak" target="_blank" rel="noreferrer" class="hover:text-white transition">GitHub</a>
+        <a href="https://www.linkedin.com/in/ros-rithsakphea-9b622b290/" target="_blank" rel="noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <a href="https://t.me/ImPH_EA" target="_blank" rel="noreferrer" class="hover:text-white transition">Telegram</a>
+        <a href="mailto:rosrithsakphea@gmail.com" class="hover:text-white transition">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="particle-toggle" type="button" aria-pressed="false" class="no-print fixed bottom-4 right-4 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/85 hover:bg-slate-800 border border-white/15 backdrop-blur-xl text-xs font-mono text-slate-300 shadow-lg transition cursor-pointer">
+    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+    <span>3D Particles: Active</span>
+  </button>
+</body>
+</html>
