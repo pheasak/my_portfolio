@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Ros Rithsakphea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<script defer src="bundle.js"></script><link href="styles.css" rel="stylesheet"></head>
+<body data-particle-theme="projects">
+  <canvas id="canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/75 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 font-display font-bold text-lg tracking-tight text-white">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]"></span>
+        <span>Ros Rithsakphea</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1.5" aria-label="Primary">
+        <a data-nav-link href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Home</a>
+        <a data-nav-link href="about.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">About</a>
+        <a data-nav-link href="projects.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Projects</a>
+        <a data-nav-link href="services.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Services</a>
+        <a data-nav-link href="blog.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Blog</a>
+        <a data-nav-link href="resume.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Resume</a>
+        <a data-nav-link href="contact.html" class="ml-2 px-4 py-1.5 rounded-lg text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition">Contact</a>
+      </nav>
+      <button id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg border border-white/10 text-slate-300 hover:text-white hover:bg-white/5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-slate-950/95 backdrop-blur-2xl px-5 py-4 space-y-1.5">
+      <a data-nav-link href="index.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Home</a>
+      <a data-nav-link href="about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">About</a>
+      <a data-nav-link href="projects.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Projects</a>
+      <a data-nav-link href="services.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Services</a>
+      <a data-nav-link href="blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Blog</a>
+      <a data-nav-link href="resume.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Resume</a>
+      <a data-nav-link href="contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-sky-400 border border-sky-500/30 bg-sky-500/10">Contact</a>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-6xl mx-auto px-5 sm:px-8 py-14 space-y-10">
+    <section class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+      <div>
+        <span class="font-mono text-xs text-sky-400">ListView.builder(itemCount: 6)</span>
+        <h1 class="text-4xl sm:text-5xl font-bold text-white tracking-tight mt-1">Featured Projects</h1>
+        <p class="text-slate-300 mt-2 max-w-xl">Production Flutter applications built across logistics, AI super apps, fintech, B2B operations, and EdTech.</p>
+      </div>
+
+      <!-- Interactive Category Filter -->
+      <div class="flex flex-wrap gap-2" role="group" aria-label="Filter projects by category">
+        <button data-filter-btn="all" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-mono border bg-sky-500/20 text-sky-300 border-sky-400/50 transition cursor-pointer">All (6)</button>
+        <button data-filter-btn="logistics" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-mono border border-white/10 text-slate-400 hover:text-white transition cursor-pointer">Logistics</button>
+        <button data-filter-btn="superapp" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-mono border border-white/10 text-slate-400 hover:text-white transition cursor-pointer">Super Apps</button>
+        <button data-filter-btn="enterprise" type="button" class="px-3.5 py-1.5 rounded-lg text-xs font-mono border border-white/10 text-slate-400 hover:text-white transition cursor-pointer">B2B &amp; EdTech</button>
+      </div>
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-6">
+      <!-- 1. TABA168 -->
+      <article data-project-card data-category="logistics" class="glass-card p-6 flex flex-col justify-between" data-reveal>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs text-slate-400">Associated with IDG</span>
+            <span class="font-mono text-xs text-emerald-400">5 Jun 2026 – Present</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-3">TABA168</h2>
+          <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside mb-5">
+            <li>Built a logistics platform for tracking and managing package deliveries.</li>
+            <li>Developed features for real-time package tracking and digital transactions.</li>
+            <li>Integrated secure REST APIs and optimized overall application performance.</li>
+            <li>Developed 30+ reusable UI components, reducing development time across multiple projects.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/15 text-sky-300 border border-sky-400/20">Flutter</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">GetX</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Logistics</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">REST API</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">UI Library</span>
+        </div>
+      </article>
+
+      <!-- 2. 5L App -->
+      <article data-project-card data-category="superapp logistics" class="glass-card p-6 flex flex-col justify-between" data-reveal>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs text-slate-400">Associated with IDG</span>
+            <span class="font-mono text-xs text-emerald-400">10 Apr 2026 – Present</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-3">5L App – Business Service Platform</h2>
+          <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside mb-5">
+            <li>Developed an AI-powered Super App integrating Land, Legal, Life, Loan, and Logistic services into a single platform.</li>
+            <li>Implemented AI Assistant, real-time communication, digital payment integration, and business partner management.</li>
+            <li>Integrated over 40 REST APIs, Firebase, WebSocket, and Google Maps for scalable, real-time mobile experiences.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/15 text-sky-300 border border-sky-400/20">Flutter</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">AI Assistant</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Bakong Payment</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Google Maps</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">WebSocket</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Firebase</span>
+        </div>
+      </article>
+
+      <!-- 3. BOB Express -->
+      <article data-project-card data-category="logistics" class="glass-card p-6 flex flex-col justify-between" data-reveal>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs text-slate-400">Associated with IDG</span>
+            <span class="font-mono text-xs text-slate-400">Sep 2025 – Nov 2025</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-3">BOB Express</h2>
+          <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside mb-5">
+            <li>Built a logistics platform for tracking and managing deliveries.</li>
+            <li>Developed features for real-time tracking and transaction handling.</li>
+            <li>Integrated backend APIs and optimized data synchronization.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/15 text-sky-300 border border-sky-400/20">Flutter</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Logistics</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Real-Time Tracking</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Data Sync</span>
+        </div>
+      </article>
+
+      <!-- 4. ERA App -->
+      <article data-project-card data-category="enterprise" class="glass-card p-6 flex flex-col justify-between" data-reveal>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs text-slate-400">Associated with IDG</span>
+            <span class="font-mono text-xs text-slate-400">Mar 2025 – Jun 2025</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-3">ERA App</h2>
+          <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside mb-5">
+            <li>Developed a digital platform for training and academic management.</li>
+            <li>Implemented user authentication and course management features.</li>
+            <li>Improved user experience and accessibility for students.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/15 text-sky-300 border border-sky-400/20">Flutter</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">EdTech</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">User Auth</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Course Mgmt</span>
+        </div>
+      </article>
+
+      <!-- 5. PS Official -->
+      <article data-project-card data-category="enterprise" class="glass-card p-6 flex flex-col justify-between" data-reveal>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs text-slate-400">Associated with IDG</span>
+            <span class="font-mono text-xs text-slate-400">Dec 2024 – Feb 2025</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-3">PS Official (B2B Business Mobile)</h2>
+          <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside mb-5">
+            <li>Developed a mobile application for managing business operations and transactions.</li>
+            <li>Implemented order management and communication features.</li>
+            <li>Designed clean and responsive UI for improved user experience.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/15 text-sky-300 border border-sky-400/20">Flutter</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">B2B Mobile</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Order Mgmt</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Transactions</span>
+        </div>
+      </article>
+
+      <!-- 6. Super App Cambodia -->
+      <article data-project-card data-category="superapp logistics" class="glass-card p-6 flex flex-col justify-between" data-reveal>
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="font-mono text-xs text-slate-400">Associated with IDG</span>
+            <span class="font-mono text-xs text-slate-400">2023 – Sep 2025</span>
+          </div>
+          <h2 class="text-2xl font-bold text-white mb-3">Super App Cambodia</h2>
+          <ul class="space-y-2 text-sm text-slate-300 list-disc list-inside mb-5">
+            <li>Contributed to an all-in-one platform including e-commerce, travel, charity, service, and delivery.</li>
+            <li>Built reusable UI components and optimized app performance.</li>
+          </ul>
+        </div>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-500/15 text-sky-300 border border-sky-400/20">Flutter</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">E-Commerce</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">Travel &amp; Delivery</span>
+          <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 text-slate-300">UI Optimization</span>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/10 mt-16 bg-slate-950/60 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="font-mono">© 2026 Ros Rithsakphea — Phnom Penh, Cambodia</div>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/pheasak" target="_blank" rel="noreferrer" class="hover:text-white transition">GitHub</a>
+        <a href="https://www.linkedin.com/in/ros-rithsakphea-9b622b290/" target="_blank" rel="noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <a href="https://t.me/ImPH_EA" target="_blank" rel="noreferrer" class="hover:text-white transition">Telegram</a>
+        <a href="mailto:rosrithsakphea@gmail.com" class="hover:text-white transition">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="particle-toggle" type="button" aria-pressed="false" class="no-print fixed bottom-4 right-4 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/85 hover:bg-slate-800 border border-white/15 backdrop-blur-xl text-xs font-mono text-slate-300 shadow-lg transition cursor-pointer">
+    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+    <span>3D Particles: Active</span>
+  </button>
+</body>
+</html>

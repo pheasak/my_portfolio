@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Ros Rithsakphea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<script defer src="bundle.js"></script><link href="styles.css" rel="stylesheet"></head>
+<body data-particle-theme="resume">
+  <canvas id="canvas" aria-hidden="true"></canvas>
+  <div class="bg-grid-overlay" aria-hidden="true"></div>
+
+  <header class="sticky top-0 z-40 border-b border-white/10 bg-slate-950/75 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-2.5 font-display font-bold text-lg tracking-tight text-white">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]"></span>
+        <span>Ros Rithsakphea</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-1.5" aria-label="Primary">
+        <a data-nav-link href="index.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Home</a>
+        <a data-nav-link href="about.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">About</a>
+        <a data-nav-link href="projects.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Projects</a>
+        <a data-nav-link href="services.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Services</a>
+        <a data-nav-link href="blog.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Blog</a>
+        <a data-nav-link href="resume.html" class="px-3 py-1.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent hover:text-white hover:bg-white/5 transition">Resume</a>
+        <a data-nav-link href="contact.html" class="ml-2 px-4 py-1.5 rounded-lg text-sm font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 transition">Contact</a>
+      </nav>
+      <button id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden p-2 rounded-lg border border-white/10 text-slate-300 hover:text-white hover:bg-white/5">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" /></svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-slate-950/95 backdrop-blur-2xl px-5 py-4 space-y-1.5">
+      <a data-nav-link href="index.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Home</a>
+      <a data-nav-link href="about.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">About</a>
+      <a data-nav-link href="projects.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Projects</a>
+      <a data-nav-link href="services.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Services</a>
+      <a data-nav-link href="blog.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Blog</a>
+      <a data-nav-link href="resume.html" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-slate-300 border border-transparent">Resume</a>
+      <a data-nav-link href="contact.html" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-sky-400 border border-sky-500/30 bg-sky-500/10">Contact</a>
+    </div>
+  </header>
+
+  <main class="relative z-10 max-w-4xl mx-auto px-5 sm:px-8 py-14 space-y-8">
+    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 no-print">
+      <div>
+        <span class="font-mono text-xs text-emerald-400">CurriculumVitae(format: PrintReady)</span>
+        <h1 class="text-3xl sm:text-4xl font-bold text-white mt-1">Resume</h1>
+      </div>
+      <button id="print-resume" type="button" class="px-5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition cursor-pointer w-fit">
+        Print / Save PDF
+      </button>
+    </div>
+
+    <div class="glass-card p-7 sm:p-10 space-y-8">
+      <!-- Header -->
+      <div class="border-b border-white/10 pb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <img data-profile-img alt="Ros Rithsakphea" class="w-16 h-16 rounded-xl object-cover object-top border border-white/15 shrink-0" />
+          <div>
+            <h2 class="text-3xl font-bold text-white">Ros Rithsakphea</h2>
+            <p class="text-sky-400 font-medium mt-1">Mobile App Developer (Flutter &amp; Dart)</p>
+          </div>
+        </div>
+        <div class="text-xs font-mono text-slate-300 space-y-1 sm:text-right">
+          <div>Phnom Penh, Cambodia</div>
+          <div>+855-97-502-2603 · Telegram: @ImPH_EA</div>
+          <div>rosrithsakphea@gmail.com</div>
+        </div>
+      </div>
+
+      <!-- Summary -->
+      <div>
+        <h3 class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-2">Summary</h3>
+        <p class="text-sm text-slate-300 leading-relaxed">
+          Flutter Mobile Developer with 2+ years of experience developing cross-platform mobile applications for business, logistics, fintech, and enterprise solutions. Experienced in AI assistants, real-time chat, digital payments (Bakong), and location services using MVVM and GetX.
+        </p>
+      </div>
+
+      <!-- Experience -->
+      <div>
+        <h3 class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-3">Work Experience</h3>
+        <div class="space-y-2">
+          <div class="flex flex-wrap justify-between gap-2">
+            <span class="font-bold text-white">Mobile App Developer — IDG</span>
+            <span class="font-mono text-xs text-slate-400">Oct 2023 – Present</span>
+          </div>
+          <ul class="text-sm text-slate-300 list-disc list-inside space-y-1.5">
+            <li>Built &amp; shipped 6+ Flutter apps (TABA168, 5L App, BOB Express, ERA App, PS Official, Super App Cambodia).</li>
+            <li>Integrated 40+ REST APIs, WebSocket real-time channels, Firebase, Google Maps SDK, and Bakong Payment Gateway.</li>
+            <li>Created 30+ reusable Flutter UI components under MVVM + GetX architecture, accelerating delivery across teams.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Technical Skills -->
+      <div>
+        <h3 class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-3">Technical Skills</h3>
+        <div class="grid sm:grid-cols-2 gap-3 text-sm text-slate-300">
+          <div><strong class="text-white">Mobile:</strong> Flutter (Android &amp; iOS), Dart, GetX, MVVM</div>
+          <div><strong class="text-white">Languages:</strong> Dart, Java, C/C++</div>
+          <div><strong class="text-white">Integrations:</strong> REST API, WebSocket, Firebase, AI Assistant</div>
+          <div><strong class="text-white">Payments &amp; Maps:</strong> Bakong Gateway, Google Maps SDK</div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div>
+        <h3 class="font-mono text-xs uppercase tracking-wider text-sky-400 mb-3">Education</h3>
+        <div class="flex flex-wrap justify-between gap-2 text-sm">
+          <div>
+            <div class="font-bold text-white">Bachelor of Computer Science</div>
+            <div class="text-slate-400">Asia Euro University</div>
+          </div>
+          <span class="font-mono text-xs text-slate-400">2021 – 2025</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="relative z-10 border-t border-white/10 mt-16 bg-slate-950/60 backdrop-blur-md">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="font-mono">© 2026 Ros Rithsakphea — Phnom Penh, Cambodia</div>
+      <div class="flex items-center gap-5">
+        <a href="https://github.com/pheasak" target="_blank" rel="noreferrer" class="hover:text-white transition">GitHub</a>
+        <a href="https://www.linkedin.com/in/ros-rithsakphea-9b622b290/" target="_blank" rel="noreferrer" class="hover:text-white transition">LinkedIn</a>
+        <a href="https://t.me/ImPH_EA" target="_blank" rel="noreferrer" class="hover:text-white transition">Telegram</a>
+        <a href="mailto:rosrithsakphea@gmail.com" class="hover:text-white transition">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="particle-toggle" type="button" aria-pressed="false" class="no-print fixed bottom-4 right-4 z-50 flex items-center gap-2 px-3.5 py-2 rounded-full bg-slate-900/85 hover:bg-slate-800 border border-white/15 backdrop-blur-xl text-xs font-mono text-slate-300 shadow-lg transition cursor-pointer">
+    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+    <span>3D Particles: Active</span>
+  </button>
+</body>
+</html>

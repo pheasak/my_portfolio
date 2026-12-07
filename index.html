@@ -9,18 +9,18 @@
     @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap');
 
     :root {
-      --bg: #0A0F1A;
-      --bg-alt: #0D1421;
-      --surface: #121A2B;
-      --surface-hi: #182236;
-      --line: #223047;
-      --line-soft: #1A2436;
-      --text: #E7ECF3;
-      --text-dim: #8FA0B8;
-      --text-faint: #56637A;
-      --accent: #5EEAD4;
-      --accent-dim: #2C9A87;
-      --accent-warm: #F2A65A;
+      --bg: #FFFFFF;
+      --bg-alt: #F8FAFC;
+      --surface: #F1F5F9;
+      --surface-hi: #E2E8F0;
+      --line: #CBD5E1;
+      --line-soft: #E2E8F0;
+      --text: #0F172A;
+      --text-dim: #475569;
+      --text-faint: #64748B;
+      --accent: #2563EB;
+      --accent-dim: #1D4ED8;
+      --accent-warm: #D97706;
       --font-display: 'Space Grotesk', sans-serif;
       --font-mono: 'JetBrains Mono', monospace;
       --font-body: 'Inter', sans-serif;
@@ -43,6 +43,15 @@
       line-height: 1.6;
       overflow-x: hidden;
     }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section, .card, .edu-card {
+      animation: fadeIn 0.8s ease-out forwards;
+    }
+
 
     body::before {
       content: '';
@@ -52,7 +61,7 @@
         linear-gradient(var(--line-soft) 1px, transparent 1px),
         linear-gradient(90deg, var(--line-soft) 1px, transparent 1px);
       background-size: 48px 48px;
-      opacity: 0.35;
+      opacity: 0.15;
       pointer-events: none;
       z-index: 0;
     }
@@ -122,7 +131,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(10, 15, 26, 0.85);
+      background: rgba(255, 255, 255, 0.8);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--line-soft);
     }
@@ -162,12 +171,49 @@
       color: var(--text-dim);
     }
 
-    .nav-links a {
-      transition: color 0.2s;
+    /* Improved Animations & Interactivity */
+    .btn {
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+      display: inline-block;
     }
 
-    .nav-links a:hover {
-      color: var(--accent);
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    }
+
+    .card, .edu-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border: 1px solid var(--line-soft);
+      border-radius: 8px;
+    }
+
+    .card:hover, .edu-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--accent);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
     }
 
     /* ---------- Hero ---------- */
